@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中华美食 - 探索中国饮食文化</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 音频容器样式 */
+        .audio-container {
+            background-color: #f5f0e8; /* 暖色调贴合美食主题 */
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 1px solid #e0d8c8;
+        }
+        .audio-title {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        /* 音频控件样式 */
+        audio {
+            width: 90%;
+            max-width: 700px;
+            border-radius: 8px;
+            background-color: #fff;
+            padding: 5px;
+        }
+        @font-face {
+            font-family: 'ZCOOLKuaiLe'; /* 特殊字体名称 */
+            src: url('https://cdn.bootcdn.net/ajax/libs/webfont/1.6.28/fonts/zcool-kuai-le/ZCOOLKuaiLe-Regular.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        /* 轮播图炫酷字体样式*/
+        .slide-content h2, .slide-content p {
+            font-family: 'ZCOOLKuaiLe', sans-serif; /* 应用特殊炫酷字体 */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* 加文字阴影增强炫酷效果 */
+            letter-spacing: 2px; /* 字间距拉开，更有设计感 */
+        }
+        .slide-content h2 {
+            font-size: 36px !important; /* 放大标题字体，增强视觉冲击 */
+        }
+        .slide-content p {
+            font-size: 18px !important; /* 调整描述字体大小 */
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="中华美食">
+                <span>中华美食</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="recipes.html">菜谱大全</a></li>
+                <li><a href="culture.html">美食文化</a></li>
+                <li><a href="regions.html">地域美食</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn login-btn">登录</button>
+                <button class="btn register-btn">注册</button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+     <!-- ===================== 音频添加位置（导航栏下方） ===================== -->
+    <div class="audio-container">
+        <div class="container">
+            <h3 class="audio-title">🎵 聆听中华美食的故事</h3>
+            <!-- 音频标签核心代码 -->
+            <audio controls preload="none">
+                <!-- 本地音频路径说明：
+                     1. 请将音频文件（如 food_story.mp3）放在：C:/Users/Lenovo/Desktop/Chinese_food/Chinese_food/audio/ 文件夹下
+                     2. 如果音频直接放在根目录（index.html同文件夹），路径改为：src="food_story.mp3"
+                     3. 支持格式：mp3（推荐）、wav、ogg
+                -->
+                <source src="audio/food-story.mp3" type="audio/mpeg">
+                <!-- 浏览器不支持音频标签时的降级提示 -->
+                您的浏览器不支持音频播放，请更换现代浏览器（如Chrome、Edge）后重试。
+            </audio>
+        </div>
+    </div>
+    <!-- ===================== 音频添加结束 ===================== -->
+
+    <!-- 轮播图 -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="images/banners/banner1.jpg" alt="中国美食">
+                    <div class="slide-content">
+                        <h2>探索中华美食的奥秘</h2>
+                        <p>从北到南，从东到西，品味千年饮食文化</p>
+                        <a href="recipes.html" class="btn explore-btn">开始探索</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/banners/banner2.jpg" alt="八大菜系">
+                    <div class="slide-content">
+                        <h2>八大菜系，各具特色</h2>
+                        <p>川菜、鲁菜、粤菜、苏菜、浙菜、闽菜、湘菜、徽菜</p>
+                        <a href="regions.html" class="btn explore-btn">了解菜系</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/banners/banner3.jpg" alt="传统美食">
+                    <div class="slide-content">
+                        <h2>传统与创新的完美融合</h2>
+                        <p>传承古法技艺，融合现代创意</p>
+                        <a href="recipes.html" class="btn explore-btn">查看菜谱</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色菜推荐 -->
+    <section class="featured-dishes">
+        <div class="container">
+            <h2 class="section-title">特色菜品推荐</h2>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="images/dishes/dish1.jpg" alt="北京烤鸭">
+                        <div class="overlay">
+                            <a href="recipe-detail.html" class="btn quick-view">快速查看</a>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>北京烤鸭</h3>
+                        <p>北京传统名菜，色泽红润，肉质肥而不腻</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="images/dishes/dish2.jpg" alt="麻婆豆腐">
+                        <div class="overlay">
+                            <a href="recipe-detail.html" class="btn quick-view">快速查看</a>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>麻婆豆腐</h3>
+                        <p>川菜代表，麻辣鲜香，口感丰富</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="images/dishes/dish3.jpg" alt="小笼包">
+                        <div class="overlay">
+                            <a href="recipe-detail.html" class="btn quick-view">快速查看</a>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>上海小笼包</h3>
+                        <p>皮薄馅多，汤汁鲜美，江南特色</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 美食文化 -->
+    <section class="food-culture">
+        <div class="container">
+            <h2 class="section-title">中华美食文化</h2>
+            <div class="culture-content">
+                <div class="culture-text">
+                    <h3>千年传承，博大精深</h3>
+                    <p>中国饮食文化源远流长，有着五千年的历史沉淀。从《黄帝内经》到《齐民要术》，从孔子的"食不厌精，脍不厌细"到袁枚的《随园食单》，无不体现中国人对美食的追求与热爱。</p>
+                    <p>中国饮食文化讲究"色、香、味、形、器"的和谐统一，注重食材的季节性和地域性，强调阴阳平衡和食疗养生。八大菜系各具特色，反映了不同地域的自然环境、物产资源和人文风情。</p>
+                    <a href="culture.html" class="btn culture-btn">了解更多</a>
+                </div>
+                <div class="culture-image">
+                    <img src="images/dishes/culture.jpg" alt="美食文化">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地域特色 -->
+    <section class="regional-food">
+        <div class="container">
+            <h2 class="section-title">地域特色美食</h2>
+            <div class="region-tabs">
+                <button class="tab-btn active" data-region="north">北方美食</button>
+                <button class="tab-btn" data-region="south">南方美食</button>
+                <button class="tab-btn" data-region="west">西部美食</button>
+                <button class="tab-btn" data-region="east">东部美食</button>
+            </div>
+            <div class="region-content active" id="north">
+                <div class="region-dishes">
+                    <div class="region-dish">
+                        <img src="images/dishes/north2.jpg" alt="北京炸酱面">
+                        <h4>北京炸酱面</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/north1.jpg" alt="北京烧鹅">
+                        <h4>北京烧鹅</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/north3.jpg" alt="北京涮羊肉">
+                        <h4>北京涮羊肉</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/north4.jpg" alt="九转大肠">
+                        <h4>九转大肠</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="region-content" id="south">
+                <div class="region-dishes">
+                    <div class="region-dish">
+                        <img src="images/dishes/south1.jpg" alt="广东白切鸡">
+                        <h4>广东白切鸡</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/south3.jpg" alt="福建佛跳墙">
+                        <h4>福建佛跳墙</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/west6.jpg" alt="海南文昌鸡">
+                        <h4>海南文昌鸡</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/south4.jpg" alt="麻婆豆腐">
+                        <h4>麻婆豆腐</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="region-content" id="west">
+                <div class="region-dishes">
+                    <div class="region-dish">
+                        <img src="images/dishes/west7.jpg" alt="四川火锅">
+                        <h4>四川火锅</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/west8.jpg" alt="重庆小面">
+                        <h4>重庆小面</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/west9.jpg" alt="云南过桥米线">
+                        <h4>云南过桥米线</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/west10.jpg" alt="陕西肉夹馍">
+                        <h4>陕西肉夹馍</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="region-content" id="east">
+                <div class="region-dishes">
+                    <div class="region-dish">
+                        <img src="images/dishes/dish3.jpg" alt="上海小笼包">
+                        <h4>上海小笼包</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/east1.jpg" alt="江苏狮子头">
+                        <h4>江苏狮子头</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/east4.jpg" alt="浙江东坡肉">
+                        <h4>浙江东坡肉</h4>
+                    </div>
+                    <div class="region-dish">
+                        <img src="images/dishes/west4.jpg" alt="安徽臭鳜鱼">
+                        <h4>安徽臭鳜鱼</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 订阅区域 -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>订阅美食资讯</h2>
+                <p>获取最新菜谱、美食文化文章和特别优惠</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="输入您的电子邮箱" required>
+                    <button type="submit" class="btn subscribe-btn">订阅</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>关于我们</h3>
+                    <p>中华美食网致力于传播中国传统饮食文化，分享正宗菜谱，推广健康饮食理念。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="recipes.html">菜谱大全</a></li>
+                        <li><a href="culture.html">美食文化</a></li>
+                        <li><a href="regions.html">地域美食</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市房山区拱辰街道长于大街11号中国社会科学院大学</p>
+                    <p><i class="fas fa-phone"></i> 17779077612</p>
+                    <p><i class="fas fa-envelope"></i> 1906876242@qq.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 20241074112 王倩妤、20241074111 余佳 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

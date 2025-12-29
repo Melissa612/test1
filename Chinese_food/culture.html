@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美食文化 - 中华美食</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/culture.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <!-- 视频专属样式（适配页面风格） -->
+    <style>
+        /* 视频容器样式 */
+        .nav-video-section {
+            background-color: #f5f0e8; /* 贴合美食主题暖色调 */
+            padding: 30px 0;
+            border-bottom: 1px solid #e0d8c8;
+            margin-bottom: 30px;
+        }
+        .nav-video-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .nav-video-title {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        /* 视频控件样式 */
+        .nav-video {
+            width: 100%;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            outline: none;
+        }
+        /* 移动端适配 */
+        @media (max-width: 768px) {
+            .nav-video-title {
+                font-size: 16px;
+            }
+            .nav-video {
+                max-width: 100%;
+                border-radius: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="中华美食">
+                <span>中华美食</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="recipes.html">菜谱大全</a></li>
+                <li><a href="culture.html" class="active">美食文化</a></li>
+                <li><a href="regions.html">地域美食</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn login-btn">登录</button>
+                <button class="btn register-btn">注册</button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- ===================== 导航栏下方视频添加位置 ===================== -->
+    <section class="nav-video-section">
+        <div class="nav-video-container">
+            <h3 class="nav-video-title">🎬 中华美食狂想曲</h3>
+            <!-- 视频核心代码 -->
+            <video class="nav-video" controls preload="metadata" poster="images/video-cover.jpg">
+                <!-- 本地视频路径说明：
+                     1. 请将视频文件（如 culture_video.mp4）放在：C:/Users/Lenovo/Desktop/Chinese_food/Chinese_food/video/ 文件夹下
+                     2. 若视频直接在根目录（和culture.html同文件夹），路径改为：src="culture_video.mp4"
+                     3. 推荐格式：MP4（兼容所有浏览器），也支持WebM/Ogg
+                -->
+                <source src="video/food-culture.mp4" type="video/mp4">
+                <!-- 浏览器不支持HTML5视频的降级提示 -->
+                您的浏览器不支持视频播放，请更换Chrome、Edge、Firefox等现代浏览器重试。
+            </video>
+            <!-- 可选：视频简介 -->
+            <p style="margin-top: 12px; color: #666; font-size: 14px;">
+                视频简介：深度解读中华美食文化的历史脉络，从食材、技艺到饮食哲学的全方位探索
+            </p>
+        </div>
+    </section>
+    <!-- ===================== 视频添加结束 ===================== -->
+
+    <!-- 美食文化内容 -->
+    <section class="culture-page">
+        <div class="container">
+            <div class="culture-intro">
+                <h1>中华美食文化</h1>
+                <p>中国饮食文化源远流长，博大精深，是中华文明的重要组成部分。五千年的历史积淀，形成了独特的饮食哲学、烹饪技艺和餐桌礼仪。</p>
+            </div>
+            
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <div class="culture-image-card">
+                        <img src="images/culture/culture1.jpg" alt="八大菜系">
+                    </div>
+                    <div class="culture-card-content">
+                        <h3 class="culture-card-title">八大菜系</h3>
+                        <p class="culture-card-description">中国饮食文化中最具代表性的就是八大菜系：鲁菜、川菜、粤菜、苏菜、浙菜、闽菜、湘菜、徽菜。每个菜系都有其独特的风味和烹饪技法，反映了不同地域的自然环境、物产资源和人文风情。</p>
+                        <a href="#" class="read-more-btn">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-image-card">
+                        <img src="images/culture/culture2.jpg" alt="饮食哲学">
+                    </div>
+                    <div class="culture-card-content">
+                        <h3 class="culture-card-title">饮食哲学</h3>
+                        <p class="culture-card-description">中国饮食讲究"色、香、味、形、器"的和谐统一，注重阴阳平衡和食疗养生。"医食同源"的理念深入人心，许多食材既是食物也是药材。节气饮食、地域饮食、药膳等体现了中国人对饮食与健康关系的深刻理解。</p>
+                        <a href="#" class="read-more-btn">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-image-card">
+                        <img src="images/culture/culture3.jpg" alt="餐桌礼仪">
+                    </div>
+                    <div class="culture-card-content">
+                        <h3 class="culture-card-title">餐桌礼仪</h3>
+                        <p class="culture-card-description">中国餐桌礼仪体现了尊卑有序、长幼有别的传统观念。从座次安排、敬酒礼仪到用餐顺序，都有一定的规范。团圆饭、年夜饭等特殊场合的饮食习俗，更是承载着深厚的文化内涵和情感寄托。</p>
+                        <a href="#" class="read-more-btn">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-image-card">
+                        <img src="images/culture/culture4.jpg" alt="传统节日饮食">
+                    </div>
+                    <div class="culture-card-content">
+                        <h3 class="culture-card-title">传统节日饮食</h3>
+                        <p class="culture-card-description">中国的传统节日大多与特定的食物相关联：春节的饺子、元宵节的汤圆、端午节的粽子、中秋节的月饼等。这些节日食品不仅美味，更承载着丰富的文化寓意和民间传说，是中华饮食文化的重要组成部分。</p>
+                        <a href="#" class="read-more-btn">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-image-card">
+                        <img src="images/culture/culture5.jpg" alt="茶文化">
+                    </div>
+                    <div class="culture-card-content">
+                        <h3 class="culture-card-title">茶文化</h3>
+                        <p class="culture-card-description">中国是茶的故乡，茶文化源远流长。从茶的种植、采摘、制作到冲泡、品饮，形成了一套完整的文化体系。茶道精神讲究"和、敬、清、寂"，体现了中国人追求和谐、尊重自然的生活态度。</p>
+                        <a href="#" class="read-more-btn">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="culture-card">
+                    <div class="culture-image-card">
+                        <img src="images/culture/culture6.jpg" alt="饮食器具">
+                    </div>
+                    <div class="culture-card-content">
+                        <h3 class="culture-card-title">饮食器具</h3>
+                        <p class="culture-card-description">中国饮食器具种类繁多，工艺精湛。从新石器时代的陶器到商周的青铜器，从唐宋的瓷器到明清的珐琅器，饮食器具的发展反映了中国工艺美术的成就。不同材质的餐具搭配不同的菜肴，体现了中国饮食文化的精致与考究。</p>
+                        <a href="#" class="read-more-btn">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="culture-articles">
+                <h2 class="articles-title">美食文化文章</h2>
+                <div class="article-list">
+                    <div class="article-item">
+                        <div class="article-image">
+                            <img src="images/articles/article1.jpg" alt="文章图片">
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">《随园食单》中的饮食智慧</h3>
+                            <p class="article-excerpt">清代袁枚所著的《随园食单》是中国古代饮食文化的集大成之作，书中详细记载了300多种菜肴的制作方法，并阐述了"食不厌精，脍不厌细"的饮食理念...</p>
+                            <a href="#" class="read-article-btn">阅读全文</a>
+                        </div>
+                    </div>
+                    
+                    <div class="article-item">
+                        <div class="article-image">
+                            <img src="images/articles/article2.jpg" alt="文章图片">
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">中国茶道的精神内涵</h3>
+                            <p class="article-excerpt">中国茶道不仅仅是饮茶的艺术，更是一种生活哲学。茶道精神讲究"和、敬、清、寂"，体现了中国人追求和谐、尊重自然、崇尚清净的生活态度...</p>
+                            <a href="#" class="read-article-btn">阅读全文</a>
+                        </div>
+                    </div>
+                    
+                    <div class="article-item">
+                        <div class="article-image">
+                            <img src="images/articles/article3.jpg" alt="文章图片">
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">中国传统节日的饮食习俗</h3>
+                            <p class="article-excerpt">中国的传统节日大多与特定的食物相关联，这些节日食品不仅美味，更承载着丰富的文化寓意和民间传说。从春节的饺子到中秋的月饼...</p>
+                            <a href="#" class="read-article-btn">阅读全文</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>关于我们</h3>
+                    <p>中华美食网致力于传播中国传统饮食文化，分享正宗菜谱，推广健康饮食理念。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="recipes.html">菜谱大全</a></li>
+                        <li><a href="culture.html" class="active">美食文化</a></li>
+                        <li><a href="regions.html">地域美食</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市房山区拱辰街道长于大街11号中国社会科学院大学</p>
+                    <p><i class="fas fa-phone"></i>17779077612</p>
+                    <p><i class="fas fa-envelope"></i> 1906876242@qq.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 20241074112 王倩妤、20241074111 余佳 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/culture.js"></script>
+</body>
+</html>

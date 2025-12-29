@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地域美食 - 中华美食</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/regions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 全局统一画风样式（与网站保持一致） */
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .page-title {
+            text-align: center;
+            font-size: 32px;
+            margin: 30px 0;
+            font-weight: bold;
+        }
+        /* ===================== 地域美食表格（适配网站暖色调画风） ===================== */
+        .food-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .food-table thead {
+            background-color: #f5f0e8; /* 网站统一暖底色 */
+            border-bottom: 2px solid #e0d8c8;
+        }
+        .food-table th {
+            padding: 15px;
+            text-align: left;
+            font-size: 16px;
+            color: #555;
+        }
+        .food-table td {
+            padding: 15px;
+            border-bottom: 1px solid #f0e8df;
+            vertical-align: middle;
+        }
+        .food-table tbody tr:hover {
+            background-color: #fef8f2; /* hover暖色调交互 */
+        }
+        .food-name {
+            font-weight: 600;
+        }
+        .food-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 1px solid #e0d8c8;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="中华美食">
+                <span>中华美食</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="recipes.html">菜谱大全</a></li>
+                <li><a href="culture.html">美食文化</a></li>
+                <li><a href="regions.html" class="active">地域美食</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn login-btn">登录</button>
+                <button class="btn register-btn">注册</button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- 主内容区域：替换为新的地域美食表格 -->
+    <section class="regions-content">
+        <div class="container">
+            <h2 class="page-title">中国地域美食</h2>
+            
+            <!-- ===================== 新地域美食表格（核心替换部分，含注释） ===================== -->
+            <table class="food-table">
+                <thead>
+                    <tr>
+                        <th>地区</th> 
+                        <th>代表美食</th> 
+                        <th>美食特点</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 北京地区 -->
+                    <tr>
+                        <td>北京</td>
+                        <td class="food-name">芸豆卷、豌豆黄、豆汁、爆肚等</td>
+                        <td>老北京传统小吃，甜咸兼具，豆汁酸香独特，是京味饮食文化代表</td>
+                    </tr>
+                    <!-- 天津地区 -->
+                    <tr>
+                        <td>天津</td>
+                        <td class="food-name">狗不理包子、十八街麻花（津门三绝）</td>
+                        <td>狗不理包子皮薄馅大，麻花酥脆香甜，是天津标志性美食组合</td>
+                    </tr>
+                    <!-- 保定地区 -->
+                    <tr>
+                        <td>保定</td>
+                        <td class="food-name">驴肉火烧</td>
+                        <td>外酥里嫩，驴肉香而不腻，是河北保定经典街头美食</td>
+                    </tr>
+                    <!-- 山西地区 -->
+                    <tr>
+                        <td>山西</td>
+                        <td class="food-name">刀削面、羊羔儿馍</td>
+                        <td>刀削面筋道爽滑，配卤汁食用；羊羔儿馍是特色面塑美食，兼具食用与观赏性</td>
+                    </tr>
+                    <!-- 蒙古族地区 -->
+                    <tr>
+                        <td>蒙古族</td>
+                        <td class="food-name">白食（奶食）、红食（肉食）</td>
+                        <td>白食以奶制品为主，清甜醇香；红食以牛羊肉为主，粗犷鲜香，是草原饮食特色</td>
+                    </tr>
+                    <!-- 黑龙江地区 -->
+                    <tr>
+                        <td>黑龙江</td>
+                        <td class="food-name">烤冷面、锅包肉、哈尔滨红肠</td>
+                        <td>锅包肉酸甜酥脆，红肠咸香带熏味，是东北菜酸甜口与熏酱特色代表</td>
+                    </tr>
+                    <!-- 山东地区 -->
+                    <tr>
+                        <td>山东</td>
+                        <td class="food-name">德州扒鸡、泰山“三美”</td>
+                        <td>德州扒鸡软烂脱骨，泰山“三美”（白菜、豆腐、水）清淡鲜爽，体现鲁菜多元风格</td>
+                    </tr>
+                    <!-- 河南地区 -->
+                    <tr>
+                        <td>河南</td>
+                        <td class="food-name">洛阳水席、胡辣汤、烩面</td>
+                        <td>洛阳水席多汤菜，胡辣汤香辣开胃，烩面汤浓面筋，是河南早午食经典</td>
+                    </tr>
+                    <!-- 湖北地区 -->
+                    <tr>
+                        <td>湖北</td>
+                        <td class="food-name">热干面、豆皮</td>
+                        <td>热干面酱香浓郁，豆皮外酥内软，是武汉早餐“过早”的标志性美食</td>
+                    </tr>
+                    <!-- 广西地区 -->
+                    <tr>
+                        <td>广西</td>
+                        <td class="food-name">桂林米粉、柳州螺蛳粉</td>
+                        <td>桂林米粉汤鲜粉滑，螺蛳粉酸辣鲜香，是广西南北特色米粉代表</td>
+                    </tr>
+                    <!-- 重庆地区 -->
+                    <tr>
+                        <td>重庆</td>
+                        <td class="food-name">重庆火锅</td>
+                        <td>以毛肚、鸭肠等为核心食材，麻辣鲜香，是川渝火锅的经典流派</td>
+                    </tr>
+                    <!-- 海南地区 -->
+                    <tr>
+                        <td>海南</td>
+                        <td class="food-name">文昌鸡、和乐蟹（海南四大名菜）</td>
+                        <td>文昌鸡皮脆肉嫩，和乐蟹膏满黄肥，是海南海鲜与家禽美食的代表</td>
+                    </tr>
+                    <!-- 云南地区 -->
+                    <tr>
+                        <td>云南</td>
+                        <td class="food-name">过桥米线、鲜花饼</td>
+                        <td>过桥米线汤鲜料足，鲜花饼花香清甜，体现云南食材的多样性</td>
+                    </tr>
+                    <!-- 陕西地区 -->
+                    <tr>
+                        <td>陕西</td>
+                        <td class="food-name">腊汁肉夹馍、凉皮</td>
+                        <td>肉夹馍外酥里嫩，凉皮筋道酸辣，是陕西街头人气最高的美食组合</td>
+                    </tr>
+                    <!-- 甘肃地区 -->
+                    <tr>
+                        <td>甘肃</td>
+                        <td class="food-name">兰州牛肉面</td>
+                        <td>遵循“一清二白三红四绿五黄”标准，汤清味浓，是西北面食经典</td>
+                    </tr>
+                    <!-- 宁夏地区 -->
+                    <tr>
+                        <td>宁夏</td>
+                        <td class="food-name">手抓羊肉</td>
+                        <td>羊肉鲜嫩无膻味，直接手抓食用，是宁夏清真美食的代表</td>
+                    </tr>
+                    <!-- 新疆地区 -->
+                    <tr>
+                        <td>新疆</td>
+                        <td class="food-name">烤全羊、烤羊肉串</td>
+                        <td>羊肉烤至外焦里嫩，裹满孜然辣椒，是新疆烧烤美食的标志性代表</td>
+                    </tr>
+                    <!-- 香港地区 -->
+                    <tr>
+                        <td>香港</td>
+                        <td class="food-name">盆菜、虾饺、蛋挞</td>
+                        <td>盆菜食材丰富层叠，虾饺皮薄馅鲜，蛋挞酥香嫩滑，是港式美食经典</td>
+                    </tr>
+                    <!-- 澳门地区 -->
+                    <tr>
+                        <td>澳门</td>
+                        <td class="food-name">葡式蛋挞、杏仁饼</td>
+                        <td>葡式蛋挞奶香浓郁，杏仁饼酥脆香甜，是澳门中西融合的美食代表</td>
+                    </tr>
+                    <!-- 台湾地区 -->
+                    <tr>
+                        <td>台湾</td>
+                        <td class="food-name">大肠包小肠、蚵仔煎</td>
+                        <td>大肠包小肠是台式香肠夹糯米，蚵仔煎鲜香滑嫩，是台湾夜市人气美食</td>
+                    </tr>
+                </tbody>
+            </table>
+            <!-- 表格注释：
+                1. 此表格完全适配网站暖色调画风，与原有页面风格统一；
+                2. 若需补充更多地区，直接在<tbody>内新增<tr>行即可；
+            -->
+        </div>
+    </section>
+
+    <!-- 地域美食内容 -->
+    <section class="regions-page">
+        <div class="container">
+            <h1 class="page-title">中国美食地图</h1>
+            
+            <div class="region-map">
+                <img src="images/map/china-map.jpg" alt="中国美食地图">
+                <div class="map-hotspots">
+                    <div class="hotspot north" data-region="north"></div>
+                    <div class="hotspot south" data-region="south"></div>
+                    <div class="hotspot east" data-region="east"></div>
+                    <div class="hotspot west" data-region="west"></div>
+                </div>
+            </div>
+            
+            <div class="region-tabs">
+                <button class="region-tab-btn active" data-region="north">北方美食</button>
+                <button class="region-tab-btn" data-region="south">南方美食</button>
+                <button class="region-tab-btn" data-region="west">西部美食</button>
+                <button class="region-tab-btn" data-region="east">东部美食</button>
+            </div>
+            
+            <div class="region-content active" id="north">
+                <div class="region-intro">
+                    <h2>北方美食</h2>
+                    <p>中国北方地区包括华北、东北和西北地区，气候寒冷干燥，饮食以面食为主，口味偏咸鲜，讲究实惠和分量。北方菜系以鲁菜为代表，注重火候和刀工，擅长爆、炒、烧、炸等烹饪技法。</p>
+                </div>
+                
+                <div class="region-cuisines">
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>北京菜</h3>
+                            <p>宫廷菜与民间菜的结合，讲究"色、香、味、形"</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/north1.jpg" alt="北京烤鸭">
+                                <h4>北京烤鸭</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/north2.jpg" alt="炸酱面">
+                                <h4>炸酱面</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/north3.jpg" alt="涮羊肉">
+                                <h4>涮羊肉</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>山东菜（鲁菜）</h3>
+                            <p>八大菜系之首，讲究"鲜、香、脆、嫩"</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/north4.jpg" alt="九转大肠">
+                                <h4>九转大肠</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/north5.jpg" alt="葱烧海参">
+                                <h4>葱烧海参</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/north6.jpg" alt="糖醋鲤鱼">
+                                <h4>糖醋鲤鱼</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="region-content" id="south">
+                <div class="region-intro">
+                    <h2>南方美食</h2>
+                    <p>中国南方地区包括华南、华东和西南地区，气候温暖湿润，物产丰富，饮食以米饭为主，口味多样，讲究精细和原汁原味。南方菜系以粤菜、川菜、苏菜等为代表，烹饪技法多样，注重食材本味。</p>
+                </div>
+                
+                <div class="region-cuisines">
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>广东菜（粤菜）</h3>
+                            <p>八大菜系之一，讲究"清、鲜、嫩、滑、爽"</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/south1.jpg" alt="白切鸡">
+                                <h4>白切鸡</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/south2.jpg" alt="烧鹅">
+                                <h4>烧鹅</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/south3.jpg" alt="老火靓汤">
+                                <h4>老火靓汤</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>四川菜（川菜）</h3>
+                            <p>八大菜系之一，以"麻、辣、鲜、香"著称</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/south4.jpg" alt="麻婆豆腐">
+                                <h4>麻婆豆腐</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/south5.jpg" alt="水煮鱼">
+                                <h4>水煮鱼</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/south6.jpg" alt="回锅肉">
+                                <h4>回锅肉</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="region-content" id="east">
+                <div class="region-intro">
+                    <h2>东部美食</h2>
+                    <p>中国东部地区包括江浙沪一带，地处长江三角洲，水网密布，物产丰富，饮食讲究精细和时令。东部菜系以苏菜、浙菜为代表，口味偏甜，注重刀工和造型，有"东南第一佳味"之称。</p>
+                </div>
+                
+                <div class="region-cuisines">
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>江苏菜（苏菜）</h3>
+                            <p>八大菜系之一，讲究"原汁原味，咸甜适中"</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/east1.jpg" alt="狮子头">
+                                <h4>狮子头</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/east2.jpg" alt="松鼠桂鱼">
+                                <h4>松鼠桂鱼</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/east3.webp" alt="盐水鸭">
+                                <h4>盐水鸭</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>浙江菜（浙菜）</h3>
+                            <p>八大菜系之一，讲究"鲜嫩软滑，香醇绵糯"</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/east4.jpg" alt="东坡肉">
+                                <h4>东坡肉</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/east5.jpg" alt="西湖醋鱼">
+                                <h4>西湖醋鱼</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/east6.jpg" alt="龙井虾仁">
+                                <h4>龙井虾仁</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="region-content" id="west">
+                <div class="region-intro">
+                    <h2>西部美食</h2>
+                    <p>中国西部地区包括西南和西北地区，地形复杂，民族众多，饮食文化丰富多彩。西部菜系以川菜、湘菜、徽菜等为代表，口味多样，既有麻辣鲜香的川菜，也有酸辣可口的湘菜，还有讲究火工的徽菜。</p>
+                </div>
+                
+                <div class="region-cuisines">
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>湖南菜（湘菜）</h3>
+                            <p>八大菜系之一，以"酸、辣、鲜、香"著称</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/west1.jpg" alt="剁椒鱼头">
+                                <h4>剁椒鱼头</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/west2.jpg" alt="腊味合蒸">
+                                <h4>腊味合蒸</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/west3.jpg" alt="毛氏红烧肉">
+                                <h4>毛氏红烧肉</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cuisine-card">
+                        <div class="cuisine-header">
+                            <h3>安徽菜（徽菜）</h3>
+                            <p>八大菜系之一，讲究"重油、重色、重火功"</p>
+                        </div>
+                        <div class="cuisine-dishes">
+                            <div class="region-dish">
+                                <img src="images/dishes/west4.jpg" alt="臭鳜鱼">
+                                <h4>臭鳜鱼</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/dish2.jpg" alt="毛豆腐">
+                                <h4>毛豆腐</h4>
+                            </div>
+                            <div class="region-dish">
+                                <img src="images/dishes/west6.jpg" alt="火腿炖甲鱼">
+                                <h4>火腿炖甲鱼</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>关于我们</h3>
+                    <p>中华美食网致力于传播中国传统饮食文化，分享正宗菜谱，推广健康饮食理念。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="recipes.html">菜谱大全</a></li>
+                        <li><a href="culture.html">美食文化</a></li>
+                        <li><a href="regions.html" class="active">地域美食</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市房山区拱辰街道长于大街11号中国社会科学院大学</p>
+                    <p><i class="fas fa-phone"></i>17779077612</p>
+                    <p><i class="fas fa-envelope"></i> 1906876242@qq.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 20241074112 王倩妤、20241074111 余佳 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/regions.js"></script>
+</body>
+</html>
